@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #1e3c72,
+    #2a5298
+  );
+
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 30px;
+}
+
+.todo-card {
+  width: 700px;
+  max-width: 95%;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.todo-card h1 {
+  text-align: center;
+
+  color: #1e3c72;
+
+  margin-bottom: 10px;
+}
+
+.todo-card p {
+  text-align: center;
+
+  color: gray;
+
+  margin-bottom: 25px;
+}
+
+.input-section {
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.input-section input {
+  flex: 1;
+
+  min-width: 250px;
+
+  padding: 14px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+}
+
+.input-section input:focus {
+  outline: none;
+
+  border-color: #2563eb;
+}
+
+.add-btn {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 15px;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+.task-info {
+  margin-top: 20px;
+
+  text-align: center;
+
+  font-weight: bold;
+
+  color: #1e3c72;
+}
+
+.empty {
+  text-align: center;
+
+  margin-top: 30px;
+
+  color: gray;
+
+  font-size: 18px;
+}
+
+.task-list {
+  list-style: none;
+
+  margin-top: 20px;
+}
+
+.task-list li {
+  background: #f4f7ff;
+
+  margin-bottom: 12px;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.delete-btn {
+  background: #ef4444;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.clear-btn {
+  width: 100%;
+
+  margin-top: 20px;
+
+  background: #f59e0b;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.clear-btn:hover {
+  background: #d97706;
+}
+
+@media (max-width: 600px) {
+  .input-section {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    width: 100%;
+  }
+
+  .task-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
